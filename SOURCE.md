@@ -10,13 +10,13 @@ next run.
 
 | Public output | What it provides | As of | Version |
 |---|---|---|---|
-| [`data/ltcma_returns.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_returns.csv) | building-block expected returns, valuation inputs, published basis notes | model built 2026-11-27 | `blob:8491e893904a` |
-| [`data/ltcma_summary.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_summary.csv) | expected returns by dial setting, 15-year volatility, base-case Sharpe ratio | model built 2026-11-27 | `blob:9ae1e5b03939` |
-| [`data/ltcma_vol.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_vol.csv) | 15-year volatility | model built 2026-11-27 | `blob:ae427ec21cc8` |
-| [`data/ltcma_vol_v2.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_vol_v2.csv) | blended volatility | model built 2026-11-27 | `blob:9164569993f8` |
-| [`data/ltcma_corr.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_corr.csv) | sample correlation matrix (15-year) | model built 2026-11-27 | `blob:9c6320013b3f` |
-| [`data/ltcma_corr_v2.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_corr_v2.csv) | Ledoit-Wolf correlation matrix | model built 2026-11-27 | `blob:3e660ae2bc88` |
-| [`data/ltcma_meta.json`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_meta.json) | model date, horizon, inflation, CAPE | model built 2026-11-27 | `blob:2af7f2158a34` |
+| [`data/ltcma_returns.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_returns.csv) | building-block expected returns, valuation inputs, published basis notes | model built 2026-11-29 | `blob:8491e893904a` |
+| [`data/ltcma_summary.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_summary.csv) | expected returns by dial setting, 15-year volatility, base-case Sharpe ratio | model built 2026-11-29 | `blob:9dca2f79cb93` |
+| [`data/ltcma_vol.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_vol.csv) | 15-year volatility | model built 2026-11-29 | `blob:95dd0144735c` |
+| [`data/ltcma_vol_v2.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_vol_v2.csv) | blended volatility | model built 2026-11-29 | `blob:8fa581156a3d` |
+| [`data/ltcma_corr.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_corr.csv) | sample correlation matrix (15-year) | model built 2026-11-29 | `blob:898a69f3b413` |
+| [`data/ltcma_corr_v2.csv`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_corr_v2.csv) | Ledoit-Wolf correlation matrix | model built 2026-11-29 | `blob:8d277bcb0da3` |
+| [`data/ltcma_meta.json`](https://github.com/DuiArte/ltcma/blob/main/data/ltcma_meta.json) | model date, horizon, inflation, CAPE | model built 2026-11-29 | `blob:5e7b81e1d05c` |
 
 *Version* is the file's git blob id in the site repository, so the exact input can be
 checked with `git cat-file -p <id>` in a clone of https://github.com/DuiArte/ltcma.

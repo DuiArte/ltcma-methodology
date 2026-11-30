@@ -1,6 +1,6 @@
 # 02 · Risk model
 
-*As of model built 2026-11-27.*
+*As of model built 2026-11-29.*
 
 ## Volatility: two estimates
 

@@ -4,11 +4,11 @@
 
 **The long-term capital-market assumptions published on the LTCMA research site: every number, and how each one is built.**
 
-![status](https://img.shields.io/badge/status-research-blue) ![license](https://img.shields.io/badge/license-CC--BY--NC--4.0-green) ![model built](https://img.shields.io/badge/model%20built-2026--11--27-lightgrey)
+![status](https://img.shields.io/badge/status-research-blue) ![license](https://img.shields.io/badge/license-CC--BY--NC--4.0-green) ![model built](https://img.shields.io/badge/model%20built-2026--11--29-lightgrey)
 
 ---
 
-**As of model built 2026-11-27.** Expected returns are annual, nominal and in US-dollar terms over
+**As of model built 2026-11-29.** Expected returns are annual, nominal and in US-dollar terms over
 a 12-year horizon. Every figure in this repository is taken from the model outputs that the
 [LTCMA research site](https://duiarte.github.io/ltcma/) already publishes; [`SOURCE.md`](SOURCE.md) lists each output
 and its version.
