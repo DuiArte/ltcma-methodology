@@ -4,11 +4,11 @@
 
 **The long-term capital-market assumptions published on the LTCMA research site: every number, and how each one is built.**
 
-![status](https://img.shields.io/badge/status-research-blue) ![license](https://img.shields.io/badge/license-CC--BY--NC--4.0-green) ![model built](https://img.shields.io/badge/model%20built-2026--11--29-lightgrey)
+![status](https://img.shields.io/badge/status-research-blue) ![license](https://img.shields.io/badge/license-CC--BY--NC--4.0-green) ![model built](https://img.shields.io/badge/model%20built-2026--12--06-lightgrey)
 
 ---
 
-**As of model built 2026-11-29.** Expected returns are annual, nominal and in US-dollar terms over
+**As of model built 2026-12-06.** Expected returns are annual, nominal and in US-dollar terms over
 a 12-year horizon. Every figure in this repository is taken from the model outputs that the
 [LTCMA research site](https://duiarte.github.io/ltcma/) already publishes; [`SOURCE.md`](SOURCE.md) lists each output
 and its version.
@@ -17,30 +17,30 @@ and its version.
 
 | Asset | Class | Expected return (base) | Volatility (15-year) | Sharpe (base)¹ |
 |---|---|---:|---:|---:|
-| US LargeCap | Equity | 5.99% | 13.83% | 0.19 |
+| US LargeCap | Equity | 5.99% | 13.81% | 0.19 |
 | US SmallCap | Equity | 6.48% | 18.80% | 0.17 |
 | Mexico Eq | Equity | 8.00% | 22.51% | 0.21 |
-| Brazil Eq | Equity | 8.79% | 31.62% | 0.17 |
-| China Eq | Equity | 7.42% | 22.36% | 0.18 |
-| Japan Eq | Equity | 6.43% | 13.92% | 0.22 |
+| Brazil Eq | Equity | 8.79% | 31.64% | 0.17 |
+| China Eq | Equity | 7.42% | 22.38% | 0.18 |
+| Japan Eq | Equity | 6.43% | 13.89% | 0.23 |
 | UK Eq | Equity | 7.04% | 15.07% | 0.25 |
-| France Eq | Equity | 7.20% | 17.62% | 0.22 |
-| EM Eq | Equity | 8.00% | 17.03% | 0.28 |
-| DM exUS Eq | Equity | 7.73% | 14.37% | 0.31 |
+| France Eq | Equity | 7.20% | 17.57% | 0.22 |
+| EM Eq | Equity | 8.00% | 16.98% | 0.28 |
+| DM exUS Eq | Equity | 7.73% | 14.35% | 0.31 |
 | US Cash TBill | Fixed Income | 3.30% | 0.56% | n/a |
-| US Treas Interm | Fixed Income | 4.50% | 6.23% | 0.19 |
-| US Treas Long | Fixed Income | 4.80% | 13.02% | 0.12 |
-| US TIPS | Fixed Income | 4.50% | 5.02% | 0.24 |
-| US IG Corp | Fixed Income | 5.00% | 7.49% | 0.23 |
-| US HighYield | Fixed Income | 5.00% | 7.02% | 0.24 |
+| US Treas Interm | Fixed Income | 4.50% | 6.24% | 0.19 |
+| US Treas Long | Fixed Income | 4.80% | 13.01% | 0.12 |
+| US TIPS | Fixed Income | 4.50% | 5.04% | 0.24 |
+| US IG Corp | Fixed Income | 5.00% | 7.44% | 0.23 |
+| US HighYield | Fixed Income | 5.00% | 6.98% | 0.24 |
 | EM USD Sov | Fixed Income | 6.00% | 9.31% | 0.29 |
-| EM Local Debt | Fixed Income | 4.80% | 10.88% | 0.14 |
-| Global Agg exUS | Fixed Income | 3.80% | 4.04% | 0.12 |
-| Mexico Govt Local | Fixed Income | 6.30% | 15.09% | 0.20 |
-| US REITs | Real Asset | 6.30% | 16.74% | 0.18 |
-| Global REITs exUS | Real Asset | 6.40% | 15.98% | 0.19 |
-| Commodities | Real Asset | 3.50% | 17.26% | 0.01 |
-| Gold | Real Asset | 3.30% | 16.27% | 0.00 |
+| EM Local Debt | Fixed Income | 4.80% | 10.84% | 0.14 |
+| Global Agg exUS | Fixed Income | 3.80% | 4.03% | 0.12 |
+| Mexico Govt Local | Fixed Income | 6.30% | 15.13% | 0.20 |
+| US REITs | Real Asset | 6.30% | 16.69% | 0.18 |
+| Global REITs exUS | Real Asset | 6.40% | 15.95% | 0.19 |
+| Commodities | Real Asset | 3.50% | 17.30% | 0.01 |
+| Gold | Real Asset | 3.30% | 16.32% | 0.00 |
 
 ¹ (base-case expected return − the cash expected return of 3.30%) ÷ 15-year volatility.
 
