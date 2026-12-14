@@ -1,6 +1,6 @@
 # 02 · Risk model
 
-*As of model built 2026-12-06.*
+*As of model built 2026-12-13.*
 
 ## Volatility: two estimates
 
@@ -14,30 +14,30 @@ the cash expected return of 3.30%) ÷ the 15-year volatility.
 
 | Asset | 15-year | Blended | Long history blended in |
 |---|---:|---:|:---:|
-| US LargeCap | 13.81% | 13.32% | yes |
-| US SmallCap | 18.80% | 19.14% | no |
-| Mexico Eq | 22.51% | 21.78% | no |
-| Brazil Eq | 31.64% | 31.00% | no |
-| China Eq | 22.38% | 22.71% | no |
-| Japan Eq | 13.89% | 16.43% | yes |
-| UK Eq | 15.07% | 16.06% | yes |
+| US LargeCap | 13.87% | 13.34% | yes |
+| US SmallCap | 18.84% | 19.18% | no |
+| Mexico Eq | 22.54% | 21.82% | no |
+| Brazil Eq | 31.69% | 31.05% | no |
+| China Eq | 22.37% | 22.70% | no |
+| Japan Eq | 13.93% | 16.45% | yes |
+| UK Eq | 15.06% | 16.05% | yes |
 | France Eq | 17.57% | 17.24% | yes |
-| EM Eq | 16.98% | 18.73% | yes |
-| DM exUS Eq | 14.35% | 15.35% | yes |
-| US Cash TBill | 0.56% | 3.39% | yes |
-| US Treas Interm | 6.24% | 7.53% | yes |
-| US Treas Long | 13.01% | 15.14% | yes |
-| US TIPS | 5.04% | 6.01% | no |
+| EM Eq | 17.02% | 18.75% | yes |
+| DM exUS Eq | 14.37% | 15.35% | yes |
+| US Cash TBill | 0.56% | 3.38% | yes |
+| US Treas Interm | 6.23% | 7.52% | yes |
+| US Treas Long | 13.01% | 15.13% | yes |
+| US TIPS | 5.02% | 5.99% | no |
 | US IG Corp | 7.44% | 7.92% | yes |
-| US HighYield | 6.98% | 7.67% | no |
+| US HighYield | 6.98% | 7.66% | no |
 | EM USD Sov | 9.31% | 9.66% | no |
 | EM Local Debt | 10.84% | 10.82% | no |
-| Global Agg exUS | 4.03% | 5.35% | no |
+| Global Agg exUS | 4.03% | 5.34% | no |
 | Mexico Govt Local | 15.13% | 14.69% | no |
 | US REITs | 16.69% | 16.85% | no |
 | Global REITs exUS | 15.95% | 15.42% | no |
-| Commodities | 17.30% | 17.27% | no |
-| Gold | 16.32% | 18.87% | yes |
+| Commodities | 17.31% | 17.28% | no |
+| Gold | 16.30% | 18.86% | yes |
 
 ## Correlation: two matrices
 
